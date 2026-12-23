@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Abdul Sulaiman | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">AS<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="contact-link">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section class="hero container" id="home">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">COMPUTER SCIENCE ENGINEERING STUDENT</p>
+
+            <h1>Hi, I'm <span>Abdul Sulaiman</span></h1>
+
+            <h2>Aspiring AI / ML Engineer</h2>
+
+            <p>
+                I'm passionate about technology, programming,
+                problem-solving and building practical software solutions.
+                Currently exploring Artificial Intelligence and
+                Machine Learning.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">
+                    Explore My Work ↗
+                </a>
+
+                <a href="#contact" class="btn secondary-btn">
+                    Contact Me
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="mailto:abdul.sulaiman.8798@gmail.com">Email</a>
+
+                <a href="https://linkedin.com/in/abdul-sulaiman-k"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+            </div>
+
+        </div>
+
+
+        <div class="hero-card">
+
+            <div class="profile-circle">
+                AS
+            </div>
+
+            <h3>Abdul Sulaiman K</h3>
+
+            <p>CSE Student | AI/ML Enthusiast</p>
+
+            <div class="profile-details">
+                <div>
+                    <span>Current CGPA</span>
+                    <strong>9.50</strong>
+                </div>
+
+                <div>
+                    <span>Programming</span>
+                    <strong>Python, C</strong>
+                </div>
+
+                <div>
+                    <span>Career Focus</span>
+                    <strong>AI & ML</strong>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section container" id="about">
+
+        <div class="section-heading">
+            <p class="eyebrow">01 / ABOUT ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-card">
+
+            <p class="about-highlight">
+                Curious mind. Builder's mindset.
+            </p>
+
+            <p>
+                I am a Computer Science and Engineering student
+                at Francis Xavier Engineering College, Tirunelveli.
+
+                I am motivated to build a career in Artificial
+                Intelligence and Machine Learning.
+
+                I enjoy learning emerging technologies,
+                improving my programming skills and developing
+                practical solutions through logical thinking
+                and problem-solving.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section container" id="skills">
+
+        <div class="section-heading">
+            <p class="eyebrow">02 / WHAT I KNOW</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>C</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Tools</h3>
+                <div class="tags">
+                    <span>Git</span>
+                    <span>VS Code</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Soft Skills</h3>
+                <div class="tags">
+                    <span>Problem Solving</span>
+                    <span>Teamwork</span>
+                    <span>Analytical Thinking</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Interests</h3>
+                <div class="tags">
+                    <span>Artificial Intelligence</span>
+                    <span>Machine Learning</span>
+                    <span>Software Development</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+    <section class="section container" id="education">
+
+        <div class="section-heading">
+            <p class="eyebrow">03 / MY JOURNEY</p>
+            <h2>My <span>Education</span></h2>
+        </div>
+
+        <div class="education-list">
+
+            <div class="education-card">
+                <span>2025 - Present</span>
+                <h3>B.E. Computer Science and Engineering</h3>
+                <p>Francis Xavier Engineering College, Tirunelveli</p>
+                <strong>CGPA: 9.50</strong>
+            </div>
+
+            <div class="education-card">
+                <span>2023 - 2025</span>
+                <h3>Higher Secondary Certificate (HSC)</h3>
+                <p>Muslim Higher Secondary School</p>
+                <strong>97.5%</strong>
+            </div>
+
+            <div class="education-card">
+                <span>2021 - 2022</span>
+                <h3>Secondary School Leaving Certificate (SSLC)</h3>
+                <p>Muslim Higher Secondary School</p>
+                <strong>92.2%</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section container" id="projects">
+
+        <div class="section-heading">
+            <p class="eyebrow">04 / MY WORK</p>
+            <h2>My <span>Projects</span></h2>
+        </div>
+
+        <div class="project-card">
+
+            <span class="project-number">01</span>
+
+            <div>
+                <p class="project-type">COLLEGE COMPETITION</p>
+
+                <h3>Game Application</h3>
+
+                <p>
+                    Developed a game application as part of a
+                    college-level competition, applying programming
+                    concepts and creative problem-solving.
+                </p>
+
+                <div class="tags">
+                    <span>Programming</span>
+                    <span>Logic Building</span>
+                    <span>Teamwork</span>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="project-note">
+            More projects will be added as I continue learning and building.
+        </p>
+
+    </section>
+
+
+    <!-- ACHIEVEMENTS SECTION -->
+    <section class="section container" id="achievements">
+
+        <div class="section-heading">
+            <p class="eyebrow">05 / RECOGNITION</p>
+            <h2>My <span>Achievements</span></h2>
+        </div>
+
+        <div class="achievement-grid">
+
+            <div class="achievement-card">
+                <h3>🏆 Academic Excellence Award</h3>
+                <p>10th Standard - School Level</p>
+            </div>
+
+            <div class="achievement-card">
+                <h3>🏆 Academic Excellence Award</h3>
+                <p>12th Standard - School Level</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXTRA ACTIVITIES -->
+    <section class="section container" id="activities">
+
+        <div class="section-heading">
+            <p class="eyebrow">06 / BEYOND TECHNOLOGY</p>
+            <h2>Extra-curricular <span>Activities</span></h2>
+        </div>
+
+        <div class="activity-list">
+            <span>⚽ Football</span>
+            <span>♟ Chess</span>
+            <span>🏐 Volleyball</span>
+        </div>
+
+        <p class="language-line">
+            <strong>Languages:</strong> Tamil and English
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section container" id="contact">
+
+        <div class="section-heading">
+            <p class="eyebrow">07 / GET IN TOUCH</p>
+            <h2>Let's <span>Connect</span></h2>
+
+            <p class="section-subtitle">
+                Have an opportunity, idea or question?
+                Feel free to send me a message.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+
+                <h3>Let's create something meaningful.</h3>
+
+                <p>
+                    Send me a message using this form.
+                    I'll receive it directly in my email inbox.
+                </p>
+
+                <a href="mailto:abdul.sulaiman.8798@gmail.com">
+                    ✉ abdul.sulaiman.8798@gmail.com
+                </a>
+
+                <a href="https://linkedin.com/in/abdul-sulaiman-k"
+                   target="_blank" rel="noopener noreferrer">
+                    ↗ LinkedIn Profile
+                </a>
+
+            </div>
+
+
+            <!-- EMAILJS CONTACT FORM -->
+            <form id="contactForm">
+
+                <label for="user_name">Your Name</label>
+                <input
+                    type="text"
+                    id="user_name"
+                    name="user_name"
+                    placeholder="Enter your name"
+                    maxlength="80"
+                    required
+                >
+
+                <label for="user_email">Your Email</label>
+                <input
+                    type="email"
+                    id="user_email"
+                    name="user_email"
+                    placeholder="Enter your email"
+                    maxlength="120"
+                    required
+                >
+
+                <label for="subject">Subject</label>
+                <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="Enter subject"
+                    maxlength="120"
+                    required
+                >
+
+                <label for="message">Your Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message..."
+                    maxlength="2000"
+                    required
+                ></textarea>
+
+                <button type="submit" id="submitButton">
+                    Send Message ↗
+                </button>
+
+                <p id="formStatus" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © <span id="year"></span> Abdul Sulaiman K.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
